@@ -97,3 +97,19 @@ stateDiagram-v2
 - Mode En ligne testé avec un faux Supabase (Chromium) : pas encore sur de vrais iPad / iPhone ni sur le vrai serveur.
 - 2 humains maximum en ligne ; les ordinateurs ne jouent que si l'application de l'hôte est ouverte.
 - Information cachée « par confiance » : l'état complet est lisible dans la base par un compte connecté.
+
+## Identité visuelle (v2.1, 2026-11-29)
+
+Palette « Papier sombre » (mode sombre uniquement, iPhone et iPad Pro toujours en sombre).
+
+| Rôle | Valeur |
+|---|---|
+| Fond | #1C1814 |
+| Surfaces | #2A241D / #342C23 |
+| Bordures | #3A3228 |
+| Texte | #F2E8D8 |
+| Texte secondaire | #A89880 |
+| Accent | #F08A4B |
+
+Emplacement : bloc `:root` de `css/style.css` (`--bg`, `--panel`, `--txt`, `--gold`…).
+Polices : Avenir Next, titres Iowan Old Style / Georgia (système iOS, rien n'est chargé depuis le réseau).

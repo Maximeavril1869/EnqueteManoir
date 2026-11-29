@@ -54,6 +54,14 @@ Décisions (avec le propriétaire) : 2 humains obligatoires en ligne, un apparei
 - [ ] Limite connue : si l'application de l'hôte est fermée, les ordinateurs ne jouent plus.
 - [ ] Idées non réalisées : animation des déplacements, sons, historique détaillé des suggestions dans le carnet.
 
+## 2026-11-29 — v2.1 : nouvelle identité visuelle « Papier sombre » (mode sombre)
+
+- Palette B : fond #1C1814, surfaces #2A241D / #342C23, bordures #3A3228, texte #F2E8D8, texte secondaire #A89880, accent #F08A4B.
+- Polices : Avenir Next, titres Iowan Old Style / Georgia (polices système d'iOS, aucune police chargée depuis le réseau : l'app reste locale et hors ligne).
+- Couleurs : bloc `:root` de `css/style.css` (`--bg`, `--panel`, `--txt`, `--gold`…).
+- Version affichée en pied de l'écran d'accueil : `v2.0` devient `v2.1` (cache `em-v6`).
+- Vérifié par captures navigateur (390×844, mode sombre) : aucune erreur de script. Rendu réel sur iPhone / iPad Pro à valider par l'auteur.
+
 ## 2026-11-14 — v2.1 : adaptation à l'iPhone 16e (390 × ~664 utiles)
 1. Plateau limité à 44 % de la hauteur sur petit écran ; barre d'actions collée en bas : les boutons restent visibles sans défiler.
 2. Cache du service worker `em-v3`. Tests solo/en ligne OK (53 vérifications).
