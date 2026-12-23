@@ -76,3 +76,9 @@ Décisions (avec le propriétaire) : 2 humains obligatoires en ligne, un apparei
 2. Cache `em-v5`, scripts `?v=5`.
 3. Le réglage de barre d'état n'est lu qu'à l'installation : supprimer l'icône de l'écran d'accueil puis la rajouter depuis Safari.
 4. Tests : moteur + vue + e2e en ligne (53) OK.
+
+## 2026-12-23 — v2.2 : correction du cache hors ligne
+
+1. Cause : tous les jeux partagent la même adresse GitHub Pages, donc le même espace de caches. À l'activation, `sw.js` effaçait tous les caches sauf le sien, y compris ceux des autres applications, qui ne s'ouvraient alors plus hors ligne.
+2. `sw.js` n'efface plus que les caches dont le nom commence par `em-v`.
+3. Version affichée v2.2, cache `em-v7`, scripts `?v=7`.
