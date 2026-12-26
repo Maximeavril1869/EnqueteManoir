@@ -1,9 +1,9 @@
 // Service worker : le jeu fonctionne hors ligne (le mode En ligne a besoin d'internet).
-const VERSION = 'em-v7';
+const VERSION = 'em-v8';
 const FICHIERS = [
   './', 'index.html', 'manifest.webmanifest', 'css/style.css',
-  'js/main.js?v=7', 'js/ui.js', 'js/engine.js', 'js/data.js', 'js/ai.js', 'js/knowledge.js',
-  'en-ligne.js?v=7',
+  'js/main.js?v=8', 'js/ui.js', 'js/engine.js', 'js/data.js', 'js/ai.js', 'js/knowledge.js',
+  'en-ligne.js?v=8',
   'icons/icon-180.png', 'icons/icon-192.png', 'icons/icon-512.png',
 ];
 self.addEventListener('install', (e) => {

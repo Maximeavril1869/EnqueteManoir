@@ -45,6 +45,10 @@ Décisions (avec le propriétaire) : 2 humains obligatoires en ligne, un apparei
 6. Tests : `npm test` (13 tests, dont 2 sur l'absence de fuite dans la vue publique) ; test navigateur `tests/e2e/en_ligne.py` (53 vérifications : 2 appareils, conflit, plateau, coupure réseau, reprise, intrus, accusation + Rejouer, suppression, solo).
 7. `sw.js` : cache `em-v2`, jamais de cache des requêtes vers un autre site.
 
+## 2026-12-26 — 2.3 : plus de zoom au double appui
+
+- Correction : un double appui zoomait l’écran sur iPhone. `touch-action: manipulation` posé sur tous les éléments, et garde sur `touchend` (le second appui est rejoué en clic).
+
 ## À faire / à valider
 
 - [ ] Activer GitHub Pages sur le dépôt (branche `main`, dossier racine) si ce n'est pas déjà fait.

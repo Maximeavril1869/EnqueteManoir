@@ -292,7 +292,7 @@ export function menuHTML(hasSave) {
     ${hasSave ? '<button class="btn big" data-act="resume">Reprendre la partie solo</button>' : ''}
     <button class="btn big" data-act="toOnline">🌐 En ligne (2 joueurs)</button>
     <button class="btn big ghost" data-act="openRules">Règles</button>
-  </div><p class="small muted">© Tous droits réservés — Maximeavril1869 · v2.2</p></div>`;
+  </div><p class="small muted">© Tous droits réservés — Maximeavril1869 · v2.3</p></div>`;
 }
 
 export function setupHTML(cfg) {
